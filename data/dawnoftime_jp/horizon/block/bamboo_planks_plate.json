@@ -1,5 +1,5 @@
 {
-  "template": "minecraft:spruce_trapdoor",
+  "template": "minecraft:carved_pumpkin",
   "properties": {
     "hardness": 1.5,
     "explosion_resistance": 1.5,

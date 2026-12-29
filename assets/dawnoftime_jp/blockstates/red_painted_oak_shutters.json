@@ -1,122 +1,17 @@
 {
   "variants": {
-    "facing=north,half=bottom,open=false,powered=false": {
+    "facing=north": {
       "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom"
     },
-    "facing=north,half=bottom,open=false,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom"
-    },
-    "facing=north,half=bottom,open=true,powered=false": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom"
-    },
-    "facing=north,half=bottom,open=true,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom"
-    },
-    "facing=north,half=top,open=false,powered=false": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom"
-    },
-    "facing=north,half=top,open=false,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom"
-    },
-    "facing=north,half=top,open=true,powered=false": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom"
-    },
-    "facing=north,half=top,open=true,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom"
-    },
-    "facing=east,half=bottom,open=false,powered=false": {
+    "facing=east": {
       "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
       "y": 90
     },
-    "facing=east,half=bottom,open=false,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 90
-    },
-    "facing=east,half=bottom,open=true,powered=false": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 90
-    },
-    "facing=east,half=bottom,open=true,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 90
-    },
-    "facing=east,half=top,open=false,powered=false": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 90
-    },
-    "facing=east,half=top,open=false,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 90
-    },
-    "facing=east,half=top,open=true,powered=false": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 90
-    },
-    "facing=east,half=top,open=true,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 90
-    },
-    "facing=south,half=bottom,open=false,powered=false": {
+    "facing=south": {
       "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
       "y": 180
     },
-    "facing=south,half=bottom,open=false,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 180
-    },
-    "facing=south,half=bottom,open=true,powered=false": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 180
-    },
-    "facing=south,half=bottom,open=true,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 180
-    },
-    "facing=south,half=top,open=false,powered=false": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 180
-    },
-    "facing=south,half=top,open=false,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 180
-    },
-    "facing=south,half=top,open=true,powered=false": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 180
-    },
-    "facing=south,half=top,open=true,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 180
-    },
-    "facing=west,half=bottom,open=false,powered=false": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 270
-    },
-    "facing=west,half=bottom,open=false,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 270
-    },
-    "facing=west,half=bottom,open=true,powered=false": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 270
-    },
-    "facing=west,half=bottom,open=true,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 270
-    },
-    "facing=west,half=top,open=false,powered=false": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 270
-    },
-    "facing=west,half=top,open=false,powered=true": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 270
-    },
-    "facing=west,half=top,open=true,powered=false": {
-      "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
-      "y": 270
-    },
-    "facing=west,half=top,open=true,powered=true": {
+    "facing=west": {
       "model": "dawnoftime_jp:block/german/red_painted_oak_shutters_closed_bottom",
       "y": 270
     }
