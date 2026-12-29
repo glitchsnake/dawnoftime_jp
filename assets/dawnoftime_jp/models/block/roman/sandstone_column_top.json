@@ -1,8 +1,8 @@
 {
   "textures": {
-    "texturetop": "dawnoftime_jp:block/sandstone_column_top",
+    "texturetop": "minecraft:block/sandstone_top",
     "texture": "dawnoftime_jp:block/sandstone_column",
-    "particle": "dawnoftime_jp:block/sandstone_column_top"
+    "particle": "minecraft:block/sandstone_top"
   },
   "elements": [
     {

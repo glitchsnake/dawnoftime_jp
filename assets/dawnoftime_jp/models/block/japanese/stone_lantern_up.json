@@ -4,8 +4,8 @@
 	"parent": "block/block",
 	"textures": {
 		"texture": "dawnoftime_jp:block/stone_lantern",
-		"particle": "dawnoftime_jp:block/chain",
-		"chain": "dawnoftime_jp:block/chain"
+		"particle": "minecraft:block/iron_chain",
+		"chain": "minecraft:block/iron_chain"
 	},
 	"elements": [
 		{

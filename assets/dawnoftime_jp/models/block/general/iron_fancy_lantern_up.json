@@ -4,7 +4,7 @@
     "lantern": "dawnoftime_jp:block/iron_fancy_lantern",
     "light": "dawnoftime_jp:block/iron_fancy_lantern_light",
     "particle": "#lantern",
-    "chain": "dawnoftime_jp:block/chain"
+    "chain": "minecraft:block/iron_chain"
   },
   "elements": [
     {

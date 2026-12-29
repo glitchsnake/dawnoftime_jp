@@ -6,8 +6,8 @@
     "0": "dawnoftime_jp:block/waxed_oak_log_stripped",
     "1": "dawnoftime_jp:block/candlestick",
     "particle": "dawnoftime_jp:block/waxed_oak_log_stripped",
-    "3_all": "dawnoftime_jp:block/chain",
-    "all": "dawnoftime_jp:block/candle_lit"
+    "3_all": "minecraft:block/iron_chain",
+    "all": "minecraft:block/candle_lit"
   },
   "elements": [
     {

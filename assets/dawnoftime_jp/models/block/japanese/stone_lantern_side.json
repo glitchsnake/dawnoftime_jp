@@ -5,7 +5,7 @@
 	"textures": {
 		"particle": "dawnoftime_jp:block/stone_lantern",
 		"texture": "dawnoftime_jp:block/stone_lantern",
-		"2_chain": "dawnoftime_jp:block/chain"
+		"2_chain": "minecraft:block/iron_chain"
 	},
 	"elements": [
 		{

@@ -3,7 +3,7 @@
   "textures": {
     "1": "dawnoftime_jp:block/candlestick",
     "particle": "dawnoftime_jp:block/candlestick",
-    "all": "dawnoftime_jp:block/candle"
+    "all": "minecraft:block/candle"
   },
   "elements": [
     {

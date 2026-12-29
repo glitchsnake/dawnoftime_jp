@@ -1,8 +1,8 @@
 {
   "credit": "Made with Blockbench",
   "textures": {
-    "particle": "dawnoftime_jp:block/sandstone_column_top",
-    "texturetop": "dawnoftime_jp:block/sandstone_column_top",
+    "particle": "minecraft:block/sandstone_top",
+    "texturetop": "minecraft:block/sandstone_top",
     "texture": "dawnoftime_jp:block/sandstone_column"
   },
   "elements": [

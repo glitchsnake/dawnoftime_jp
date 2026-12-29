@@ -1,7 +1,7 @@
 {
   "textures": {
     "texture": "dawnoftime_jp:block/sandstone_column",
-    "particle": "dawnoftime_jp:block/sandstone_column_top"
+    "particle": "minecraft:block/sandstone_top"
   },
   "elements": [
     {
