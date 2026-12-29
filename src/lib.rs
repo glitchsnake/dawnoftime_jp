@@ -3,7 +3,7 @@
 //! - Clicking a floor or ceiling (or open window frame) places freely facing the player's yaw.
 //! - Zero trapdoor click sounds, zero ladder climbability, zero solid-backing requirement.
 use mod_api::{
-    self, BlockPart, BlockState, Direction, Hooks, LevelHost, Registrar, RegistrationContext,
+    self, BlockPart, BlockState, Hooks, LevelHost, Registrar, RegistrationContext,
     StateForPlacementEvent,
 };
 
@@ -51,13 +51,7 @@ impl BlockPart for SmartWallPlacement {
         level: &dyn LevelHost,
         event: &mut StateForPlacementEvent<'_>,
     ) -> Option<Option<BlockState>> {
-        let facing = match event.context.face {
-            Direction::North => "north",
-            Direction::South => "south",
-            Direction::East => "east",
-            Direction::West => "west",
-            Direction::Up | Direction::Down => facing_from_yaw(event.context.yaw),
-        };
+        let facing = facing_from_yaw(event.context.yaw);
         let next = level.state_with_property(event.state, "facing", facing)?;
         Some(Some(next))
     }
