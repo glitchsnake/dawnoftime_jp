@@ -9,20 +9,6 @@
     "occludes": false
   },
   "item": true,
-  "state_properties": {
-    "vertical_connection": {
-      "type": "enum",
-      "values": [
-        "above",
-        "both",
-        "none",
-        "under"
-      ]
-    }
-  },
-  "default_state": {
-    "vertical_connection": "none"
-  },
   "shapes": {
     "default": [
       [

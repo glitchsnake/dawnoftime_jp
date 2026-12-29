@@ -1,15 +1,6 @@
 {
   "variants": {
-    "vertical_connection=under": {
-      "model": "dawnoftime_jp:block/japanese/paper_lamp_top"
-    },
-    "vertical_connection=both": {
-      "model": "dawnoftime_jp:block/japanese/paper_lamp_middle"
-    },
-    "vertical_connection=above": {
-      "model": "dawnoftime_jp:block/japanese/paper_lamp_bottom"
-    },
-    "vertical_connection=none": {
+    "": {
       "model": "dawnoftime_jp:block/japanese/paper_lamp_lone"
     }
   }

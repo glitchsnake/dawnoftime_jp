@@ -1,5 +1,5 @@
 {
-  "template": "minecraft:spruce_planks",
+  "template": "minecraft:glass",
   "properties": {
     "hardness": 0.6,
     "explosion_resistance": 0.6,
@@ -17,29 +17,99 @@
         "south",
         "west"
       ]
-    },
-    "horizontal_connection": {
-      "type": "enum",
-      "values": [
-        "both",
-        "left",
-        "none",
-        "right"
-      ]
-    },
-    "vertical_connection": {
-      "type": "enum",
-      "values": [
-        "above",
-        "both",
-        "none",
-        "under"
-      ]
     }
   },
   "default_state": {
-    "facing": "north",
-    "horizontal_connection": "none",
-    "vertical_connection": "none"
+    "facing": "north"
+  },
+  "shapes": {
+    "property": "facing",
+    "values": {
+      "north": [
+        [
+          0.0,
+          0.0,
+          0.4375,
+          1.0,
+          1.0,
+          0.5625
+        ]
+      ],
+      "south": [
+        [
+          0.0,
+          0.0,
+          0.4375,
+          1.0,
+          1.0,
+          0.5625
+        ]
+      ],
+      "east": [
+        [
+          0.4375,
+          0.0,
+          0.0,
+          0.5625,
+          1.0,
+          1.0
+        ]
+      ],
+      "west": [
+        [
+          0.4375,
+          0.0,
+          0.0,
+          0.5625,
+          1.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "collision_shapes": {
+    "property": "facing",
+    "values": {
+      "north": [
+        [
+          0.0,
+          0.0,
+          0.4375,
+          1.0,
+          1.0,
+          0.5625
+        ]
+      ],
+      "south": [
+        [
+          0.0,
+          0.0,
+          0.4375,
+          1.0,
+          1.0,
+          0.5625
+        ]
+      ],
+      "east": [
+        [
+          0.4375,
+          0.0,
+          0.0,
+          0.5625,
+          1.0,
+          1.0
+        ]
+      ],
+      "west": [
+        [
+          0.4375,
+          0.0,
+          0.0,
+          0.5625,
+          1.0,
+          1.0
+        ]
+      ]
+    }
   }
 }

@@ -1,32 +1,7 @@
 {
   "variants": {
-    "vertical_connection=under,inverted=false": {
-      "model": "dawnoftime_jp:block/japanese/paper_folding_screen_top"
-    },
-    "vertical_connection=both,inverted=false": {
-      "model": "dawnoftime_jp:block/japanese/paper_folding_screen_middle"
-    },
-    "vertical_connection=above,inverted=false": {
-      "model": "dawnoftime_jp:block/japanese/paper_folding_screen_bottom"
-    },
-    "vertical_connection=none,inverted=false": {
+    "": {
       "model": "dawnoftime_jp:block/japanese/paper_folding_screen_lone"
-    },
-    "vertical_connection=under,inverted=true": {
-      "model": "dawnoftime_jp:block/japanese/paper_folding_screen_top",
-      "y": 90
-    },
-    "vertical_connection=both,inverted=true": {
-      "model": "dawnoftime_jp:block/japanese/paper_folding_screen_middle",
-      "y": 90
-    },
-    "vertical_connection=above,inverted=true": {
-      "model": "dawnoftime_jp:block/japanese/paper_folding_screen_bottom",
-      "y": 90
-    },
-    "vertical_connection=none,inverted=true": {
-      "model": "dawnoftime_jp:block/japanese/paper_folding_screen_lone",
-      "y": 90
     }
   }
 }
