@@ -1,40 +1,13 @@
 {
   "multipart": [
     {
-      "when": {
-        "fence_pillar": "none"
-      },
-      "apply": {
-        "model": "dawnoftime_jp:block/japanese/charred_spruce_railing_post_none"
-      }
-    },
-    {
-      "when": {
-        "fence_pillar": "pillar_small"
-      },
       "apply": {
         "model": "dawnoftime_jp:block/japanese/charred_spruce_railing_post_small"
       }
     },
     {
       "when": {
-        "fence_pillar": "pillar_big"
-      },
-      "apply": {
-        "model": "dawnoftime_jp:block/japanese/charred_spruce_railing_post_big"
-      }
-    },
-    {
-      "when": {
-        "fence_pillar": "cap_pillar_big"
-      },
-      "apply": {
-        "model": "dawnoftime_jp:block/japanese/charred_spruce_railing_post_cap_big"
-      }
-    },
-    {
-      "when": {
-        "north": "true"
+        "north": true
       },
       "apply": {
         "model": "dawnoftime_jp:block/japanese/charred_spruce_railing_side"
@@ -42,7 +15,7 @@
     },
     {
       "when": {
-        "east": "true"
+        "east": true
       },
       "apply": {
         "model": "dawnoftime_jp:block/japanese/charred_spruce_railing_side",
@@ -51,7 +24,7 @@
     },
     {
       "when": {
-        "south": "true"
+        "south": true
       },
       "apply": {
         "model": "dawnoftime_jp:block/japanese/charred_spruce_railing_side",
@@ -60,7 +33,7 @@
     },
     {
       "when": {
-        "west": "true"
+        "west": true
       },
       "apply": {
         "model": "dawnoftime_jp:block/japanese/charred_spruce_railing_side",

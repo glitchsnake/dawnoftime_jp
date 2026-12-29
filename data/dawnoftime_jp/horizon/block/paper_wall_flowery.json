@@ -1,40 +1,10 @@
 {
-  "template": "minecraft:spruce_planks",
+  "template": "minecraft:glass_pane",
   "properties": {
     "hardness": 0.6,
     "explosion_resistance": 0.6,
     "requires_tool": false,
     "sounds": "minecraft:spruce_planks"
   },
-  "item": true,
-  "state_properties": {
-    "east": {
-      "type": "boolean"
-    },
-    "north": {
-      "type": "boolean"
-    },
-    "south": {
-      "type": "boolean"
-    },
-    "vertical_connection": {
-      "type": "enum",
-      "values": [
-        "above",
-        "both",
-        "none",
-        "under"
-      ]
-    },
-    "west": {
-      "type": "boolean"
-    }
-  },
-  "default_state": {
-    "east": "false",
-    "north": "false",
-    "south": "false",
-    "vertical_connection": "none",
-    "west": "false"
-  }
+  "item": true
 }

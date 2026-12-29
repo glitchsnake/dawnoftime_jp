@@ -1,5 +1,5 @@
 {
-  "template": "minecraft:spruce_planks",
+  "template": "minecraft:stripped_spruce_log",
   "properties": {
     "hardness": 1.5,
     "explosion_resistance": 1.5,
@@ -7,32 +7,6 @@
     "sounds": "minecraft:bamboo_planks"
   },
   "item": true,
-  "state_properties": {
-    "axis": {
-      "type": "enum",
-      "values": [
-        "x",
-        "z"
-      ]
-    },
-    "pillar_connection": {
-      "type": "enum",
-      "values": [
-        "10_pixels",
-        "4_pixels",
-        "6_pixels",
-        "8_pixels"
-      ]
-    },
-    "subaxis": {
-      "type": "boolean"
-    }
-  },
-  "default_state": {
-    "axis": "x",
-    "pillar_connection": "10_pixels",
-    "subaxis": "false"
-  },
   "shapes": {
     "default": [
       [
