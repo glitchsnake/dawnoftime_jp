@@ -1,6 +1,6 @@
 id = "dawnoftime_jp"
 name = "Dawn of Time: Japanese Blocks"
-version = "0.2.6"
+version = "0.2.7"
 description = "107 traditional Japanese building blocks (charred spruce, gray roof tiles, red painted timber, tatami, bamboo, paper walls & doors, lanterns, tea set, furniture) ported from Dawn of Time 1.11.0 (MIT)."
 authors = ["Poulpinou", "TheGoldenWorld", "glitchsnake (Horizon port)"]
 license = "MIT"

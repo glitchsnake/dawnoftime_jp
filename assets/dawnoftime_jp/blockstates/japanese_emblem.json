@@ -1,39 +1,19 @@
 {
-  "multipart": [
-    {
-      "when": {
-        "north": "true"
-      },
-      "apply": {
-        "model": "dawnoftime_jp:block/japanese/japanese_emblem"
-      }
+  "variants": {
+    "facing=north": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem"
     },
-    {
-      "when": {
-        "east": "true"
-      },
-      "apply": {
-        "model": "dawnoftime_jp:block/japanese/japanese_emblem",
-        "y": 90
-      }
+    "facing=east": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 90
     },
-    {
-      "when": {
-        "south": "true"
-      },
-      "apply": {
-        "model": "dawnoftime_jp:block/japanese/japanese_emblem",
-        "y": 180
-      }
+    "facing=south": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 180
     },
-    {
-      "when": {
-        "west": "true"
-      },
-      "apply": {
-        "model": "dawnoftime_jp:block/japanese/japanese_emblem",
-        "y": 270
-      }
+    "facing=west": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 270
     }
-  ]
+  }
 }
