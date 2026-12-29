@@ -1,5 +1,5 @@
 {
-  "template": "minecraft:carved_pumpkin",
+  "template": "minecraft:ladder",
   "properties": {
     "hardness": 1.5,
     "explosion_resistance": 1.5,
