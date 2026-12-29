@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MM"
+  ],
+  "key": {
+    "M": "minecraft:stone_bricks"
+  },
+  "result": {
+    "id": "dawnoftime_jp:orange_terracotta_plate",
+    "count": 4
+  }
+}

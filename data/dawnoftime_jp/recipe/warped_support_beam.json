@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:spruce_planks",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "dawnoftime_jp:warped_support_beam",
+    "count": 2
+  }
+}

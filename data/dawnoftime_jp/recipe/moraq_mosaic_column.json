@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:stone_bricks",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "dawnoftime_jp:moraq_mosaic_column",
+    "count": 2
+  }
+}
