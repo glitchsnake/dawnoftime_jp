@@ -1,93 +1,147 @@
 {
   "variants": {
-    "facing=west,shape=straight": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
-      "y": 270,
-      "uvlock": true
-    },
-    "facing=east,shape=straight": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
-      "y": 90,
-      "uvlock": true
-    },
-    "facing=north,shape=straight": {
+    "facing=north,half=bottom,open=false,powered=false": {
       "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate"
     },
-    "facing=south,shape=straight": {
+    "facing=north,half=bottom,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate"
+    },
+    "facing=north,half=bottom,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate"
+    },
+    "facing=north,half=bottom,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate"
+    },
+    "facing=north,half=top,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate"
+    },
+    "facing=north,half=top,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate"
+    },
+    "facing=north,half=top,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate"
+    },
+    "facing=north,half=top,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate"
+    },
+    "facing=east,half=bottom,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=east,half=bottom,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=east,half=bottom,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=east,half=bottom,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=east,half=top,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=east,half=top,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=east,half=top,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=east,half=top,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=south,half=bottom,open=false,powered=false": {
       "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
       "y": 180,
       "uvlock": true
     },
-    "facing=west,shape=outer_right": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_outer",
-      "y": 270,
-      "uvlock": true
-    },
-    "facing=east,shape=outer_right": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_outer",
-      "y": 90,
-      "uvlock": true
-    },
-    "facing=north,shape=outer_right": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_outer"
-    },
-    "facing=south,shape=outer_right": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_outer",
+    "facing=south,half=bottom,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
       "y": 180,
       "uvlock": true
     },
-    "facing=west,shape=outer_left": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_outer",
+    "facing=south,half=bottom,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
       "y": 180,
       "uvlock": true
     },
-    "facing=east,shape=outer_left": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_outer"
-    },
-    "facing=north,shape=outer_left": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_outer",
-      "y": 270,
-      "uvlock": true
-    },
-    "facing=south,shape=outer_left": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_outer",
-      "y": 90,
-      "uvlock": true
-    },
-    "facing=west,shape=inner_right": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_inner",
-      "y": 270,
-      "uvlock": true
-    },
-    "facing=east,shape=inner_right": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_inner",
-      "y": 90,
-      "uvlock": true
-    },
-    "facing=north,shape=inner_right": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_inner"
-    },
-    "facing=south,shape=inner_right": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_inner",
+    "facing=south,half=bottom,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
       "y": 180,
       "uvlock": true
     },
-    "facing=west,shape=inner_left": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_inner",
+    "facing=south,half=top,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
       "y": 180,
       "uvlock": true
     },
-    "facing=east,shape=inner_left": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_inner"
+    "facing=south,half=top,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 180,
+      "uvlock": true
     },
-    "facing=north,shape=inner_left": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_inner",
+    "facing=south,half=top,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=south,half=top,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=west,half=bottom,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
       "y": 270,
       "uvlock": true
     },
-    "facing=south,shape=inner_left": {
-      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate_inner",
-      "y": 90,
+    "facing=west,half=bottom,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=west,half=bottom,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=west,half=bottom,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=west,half=top,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=west,half=top,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=west,half=top,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=west,half=top,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/gray_roof_tiles_plate",
+      "y": 270,
       "uvlock": true
     }
   }

@@ -1,183 +1,123 @@
 {
   "variants": {
-    "facing=north,half=bottom,hinge=left,open_position=closed": {
+    "facing=north,half=bottom,open=false,powered=false": {
       "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom"
     },
-    "facing=north,half=bottom,hinge=right,open_position=closed": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom_rh"
+    "facing=north,half=bottom,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom"
     },
-    "facing=north,half=top,hinge=left,open_position=closed": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_top"
+    "facing=north,half=bottom,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom"
     },
-    "facing=north,half=top,hinge=right,open_position=closed": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_top_rh"
+    "facing=north,half=bottom,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom"
     },
-    "facing=north,half=bottom,hinge=left,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_bottom"
+    "facing=north,half=top,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom"
     },
-    "facing=north,half=bottom,hinge=right,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_bottom_rh"
+    "facing=north,half=top,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom"
     },
-    "facing=north,half=top,hinge=left,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_top"
+    "facing=north,half=top,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom"
     },
-    "facing=north,half=top,hinge=right,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_top_rh"
+    "facing=north,half=top,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom"
     },
-    "facing=north,half=bottom,hinge=left,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_bottom"
-    },
-    "facing=north,half=bottom,hinge=right,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_bottom_rh"
-    },
-    "facing=north,half=top,hinge=left,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_top"
-    },
-    "facing=north,half=top,hinge=right,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_top_rh"
-    },
-    "facing=east,half=bottom,hinge=left,open_position=closed": {
+    "facing=east,half=bottom,open=false,powered=false": {
       "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 90
     },
-    "facing=east,half=bottom,hinge=right,open_position=closed": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom_rh",
+    "facing=east,half=bottom,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 90
     },
-    "facing=east,half=top,hinge=left,open_position=closed": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_top",
+    "facing=east,half=bottom,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 90
     },
-    "facing=east,half=top,hinge=right,open_position=closed": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_top_rh",
+    "facing=east,half=bottom,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 90
     },
-    "facing=east,half=bottom,hinge=left,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_bottom",
+    "facing=east,half=top,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 90
     },
-    "facing=east,half=bottom,hinge=right,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_bottom_rh",
+    "facing=east,half=top,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 90
     },
-    "facing=east,half=top,hinge=left,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_top",
+    "facing=east,half=top,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 90
     },
-    "facing=east,half=top,hinge=right,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_top_rh",
+    "facing=east,half=top,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 90
     },
-    "facing=east,half=bottom,hinge=left,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_bottom",
-      "y": 90
-    },
-    "facing=east,half=bottom,hinge=right,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_bottom_rh",
-      "y": 90
-    },
-    "facing=east,half=top,hinge=left,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_top",
-      "y": 90
-    },
-    "facing=east,half=top,hinge=right,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_top_rh",
-      "y": 90
-    },
-    "facing=south,half=bottom,hinge=left,open_position=closed": {
+    "facing=south,half=bottom,open=false,powered=false": {
       "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 180
     },
-    "facing=south,half=bottom,hinge=right,open_position=closed": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom_rh",
+    "facing=south,half=bottom,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 180
     },
-    "facing=south,half=top,hinge=left,open_position=closed": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_top",
+    "facing=south,half=bottom,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 180
     },
-    "facing=south,half=top,hinge=right,open_position=closed": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_top_rh",
+    "facing=south,half=bottom,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 180
     },
-    "facing=south,half=bottom,hinge=left,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_bottom",
+    "facing=south,half=top,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 180
     },
-    "facing=south,half=bottom,hinge=right,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_bottom_rh",
+    "facing=south,half=top,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 180
     },
-    "facing=south,half=top,hinge=left,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_top",
+    "facing=south,half=top,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 180
     },
-    "facing=south,half=top,hinge=right,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_top_rh",
+    "facing=south,half=top,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 180
     },
-    "facing=south,half=bottom,hinge=left,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_bottom",
-      "y": 180
-    },
-    "facing=south,half=bottom,hinge=right,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_bottom_rh",
-      "y": 180
-    },
-    "facing=south,half=top,hinge=left,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_top",
-      "y": 180
-    },
-    "facing=south,half=top,hinge=right,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_top_rh",
-      "y": 180
-    },
-    "facing=west,half=bottom,hinge=left,open_position=closed": {
+    "facing=west,half=bottom,open=false,powered=false": {
       "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 270
     },
-    "facing=west,half=bottom,hinge=right,open_position=closed": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom_rh",
+    "facing=west,half=bottom,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 270
     },
-    "facing=west,half=top,hinge=left,open_position=closed": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_top",
+    "facing=west,half=bottom,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 270
     },
-    "facing=west,half=top,hinge=right,open_position=closed": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_top_rh",
+    "facing=west,half=bottom,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 270
     },
-    "facing=west,half=bottom,hinge=left,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_bottom",
+    "facing=west,half=top,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 270
     },
-    "facing=west,half=bottom,hinge=right,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_bottom_rh",
+    "facing=west,half=top,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 270
     },
-    "facing=west,half=top,hinge=left,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_top",
+    "facing=west,half=top,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 270
     },
-    "facing=west,half=top,hinge=right,open_position=half": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_half_top_rh",
-      "y": 270
-    },
-    "facing=west,half=bottom,hinge=left,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_bottom",
-      "y": 270
-    },
-    "facing=west,half=bottom,hinge=right,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_bottom_rh",
-      "y": 270
-    },
-    "facing=west,half=top,hinge=left,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_top",
-      "y": 270
-    },
-    "facing=west,half=top,hinge=right,open_position=full": {
-      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_full_top_rh",
+    "facing=west,half=top,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/red_painted_shutters_closed_bottom",
       "y": 270
     }
   }

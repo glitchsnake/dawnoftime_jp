@@ -1,5 +1,5 @@
 {
-  "template": "minecraft:carved_pumpkin",
+  "template": "minecraft:spruce_trapdoor",
   "properties": {
     "hardness": 2.0,
     "explosion_resistance": 2.0,
@@ -8,24 +8,6 @@
     "occludes": false
   },
   "item": true,
-  "state_properties": {
-    "corner": {
-      "type": "enum",
-      "values": [
-        "bottom_left",
-        "bottom_right",
-        "top_left",
-        "top_right"
-      ]
-    },
-    "open": {
-      "type": "boolean"
-    }
-  },
-  "default_state": {
-    "corner": "bottom_left",
-    "open": "false"
-  },
   "shapes": {
     "property": "facing",
     "values": {

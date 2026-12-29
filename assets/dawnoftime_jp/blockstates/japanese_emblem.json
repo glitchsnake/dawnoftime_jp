@@ -1,19 +1,124 @@
 {
   "variants": {
-    "facing=south": {
-      "model": "dawnoftime_jp:block/japanese/japanese_emblem"
-    },
-    "facing=west": {
-      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
-      "y": 90
-    },
-    "facing=north": {
+    "facing=north,half=bottom,open=false,powered=false": {
       "model": "dawnoftime_jp:block/japanese/japanese_emblem",
       "y": 180
     },
-    "facing=east": {
+    "facing=north,half=bottom,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 180
+    },
+    "facing=north,half=bottom,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 180
+    },
+    "facing=north,half=bottom,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 180
+    },
+    "facing=north,half=top,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 180
+    },
+    "facing=north,half=top,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 180
+    },
+    "facing=north,half=top,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 180
+    },
+    "facing=north,half=top,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 180
+    },
+    "facing=east,half=bottom,open=false,powered=false": {
       "model": "dawnoftime_jp:block/japanese/japanese_emblem",
       "y": 270
+    },
+    "facing=east,half=bottom,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 270
+    },
+    "facing=east,half=bottom,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 270
+    },
+    "facing=east,half=bottom,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 270
+    },
+    "facing=east,half=top,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 270
+    },
+    "facing=east,half=top,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 270
+    },
+    "facing=east,half=top,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 270
+    },
+    "facing=east,half=top,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 270
+    },
+    "facing=south,half=bottom,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem"
+    },
+    "facing=south,half=bottom,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem"
+    },
+    "facing=south,half=bottom,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem"
+    },
+    "facing=south,half=bottom,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem"
+    },
+    "facing=south,half=top,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem"
+    },
+    "facing=south,half=top,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem"
+    },
+    "facing=south,half=top,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem"
+    },
+    "facing=south,half=top,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem"
+    },
+    "facing=west,half=bottom,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 90
+    },
+    "facing=west,half=bottom,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 90
+    },
+    "facing=west,half=bottom,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 90
+    },
+    "facing=west,half=bottom,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 90
+    },
+    "facing=west,half=top,open=false,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 90
+    },
+    "facing=west,half=top,open=false,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 90
+    },
+    "facing=west,half=top,open=true,powered=false": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 90
+    },
+    "facing=west,half=top,open=true,powered=true": {
+      "model": "dawnoftime_jp:block/japanese/japanese_emblem",
+      "y": 90
     }
   }
 }
