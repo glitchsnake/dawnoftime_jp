@@ -5,7 +5,8 @@
     "explosion_resistance": 2.0,
     "requires_tool": false,
     "sounds": "minecraft:stone_bricks",
-    "light": 15
+    "light": 15,
+    "occludes": false
   },
   "item": true,
   "state_properties": {
