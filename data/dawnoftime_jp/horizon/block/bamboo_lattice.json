@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:glass_pane",
+  "properties": {
+    "hardness": 1.5,
+    "explosion_resistance": 1.5,
+    "requires_tool": false,
+    "sounds": "minecraft:bamboo_planks"
+  },
+  "item": true
+}

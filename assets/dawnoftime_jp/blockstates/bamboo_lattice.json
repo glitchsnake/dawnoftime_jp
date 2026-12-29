@@ -1,0 +1,39 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "north": "true"
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/general/bamboo_lattice"
+      }
+    },
+    {
+      "when": {
+        "east": "true"
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/general/bamboo_lattice",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true"
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/general/bamboo_lattice",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true"
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/general/bamboo_lattice",
+        "y": 270
+      }
+    }
+  ]
+}

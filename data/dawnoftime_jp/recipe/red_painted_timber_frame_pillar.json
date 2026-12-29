@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "dawnoftime_jp:red_painted_log",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "dawnoftime_jp:red_painted_timber_frame_pillar",
+    "count": 2
+  }
+}

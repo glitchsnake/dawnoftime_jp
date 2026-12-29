@@ -1,0 +1,36 @@
+{
+  "template": "minecraft:spruce_planks",
+  "properties": {
+    "hardness": 0.8,
+    "explosion_resistance": 0.8,
+    "requires_tool": false,
+    "sounds": "minecraft:hay_block"
+  },
+  "item": true,
+  "state_properties": {
+    "facing": {
+      "type": "enum",
+      "values": [
+        "east",
+        "north",
+        "south",
+        "west"
+      ]
+    },
+    "occupied": {
+      "type": "boolean"
+    },
+    "part": {
+      "type": "enum",
+      "values": [
+        "foot",
+        "head"
+      ]
+    }
+  },
+  "default_state": {
+    "facing": "north",
+    "occupied": "false",
+    "part": "foot"
+  }
+}

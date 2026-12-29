@@ -1,0 +1,122 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "dawnoftime_jp:block/japanese/paper_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "bottom": true
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/japanese/paper_wall_side_bottom"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "bottom": true
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/japanese/paper_wall_side_bottom",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "bottom": true
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/japanese/paper_wall_side_bottom",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "bottom": true
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/japanese/paper_wall_side_bottom",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": true,
+        "bottom": false
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/japanese/paper_wall_side"
+      }
+    },
+    {
+      "when": {
+        "east": true,
+        "bottom": false
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/japanese/paper_wall_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": true,
+        "bottom": false
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/japanese/paper_wall_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": true,
+        "bottom": false
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/japanese/paper_wall_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": false
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/japanese/paper_wall_noside"
+      }
+    },
+    {
+      "when": {
+        "east": false
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/japanese/paper_wall_noside",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": false
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/japanese/paper_wall_noside",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": false
+      },
+      "apply": {
+        "model": "dawnoftime_jp:block/japanese/paper_wall_noside",
+        "y": 270
+      }
+    }
+  ]
+}

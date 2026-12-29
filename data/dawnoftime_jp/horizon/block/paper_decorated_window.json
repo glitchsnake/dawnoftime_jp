@@ -1,0 +1,44 @@
+{
+  "template": "minecraft:spruce_planks",
+  "properties": {
+    "hardness": 0.6,
+    "explosion_resistance": 0.6,
+    "requires_tool": false,
+    "sounds": "minecraft:spruce_planks"
+  },
+  "item": true,
+  "state_properties": {
+    "facing": {
+      "type": "enum",
+      "values": [
+        "east",
+        "north",
+        "south",
+        "west"
+      ]
+    },
+    "horizontal_connection": {
+      "type": "enum",
+      "values": [
+        "both",
+        "left",
+        "none",
+        "right"
+      ]
+    },
+    "vertical_connection": {
+      "type": "enum",
+      "values": [
+        "above",
+        "both",
+        "none",
+        "under"
+      ]
+    }
+  },
+  "default_state": {
+    "facing": "north",
+    "horizontal_connection": "none",
+    "vertical_connection": "none"
+  }
+}

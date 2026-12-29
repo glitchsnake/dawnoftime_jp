@@ -1,0 +1,30 @@
+{
+  "template": "minecraft:spruce_planks",
+  "properties": {
+    "hardness": 1.5,
+    "explosion_resistance": 1.5,
+    "requires_tool": false,
+    "sounds": "minecraft:bamboo_planks"
+  },
+  "item": true,
+  "state_properties": {
+    "axis_x": {
+      "type": "boolean"
+    },
+    "axis_y": {
+      "type": "boolean"
+    },
+    "axis_z": {
+      "type": "boolean"
+    },
+    "bottom": {
+      "type": "boolean"
+    }
+  },
+  "default_state": {
+    "axis_x": "false",
+    "axis_y": "false",
+    "axis_z": "false",
+    "bottom": "false"
+  }
+}
