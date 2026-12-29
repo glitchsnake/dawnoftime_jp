@@ -1,5 +1,5 @@
 {
-  "template": "minecraft:spruce_planks",
+  "template": "minecraft:carved_pumpkin",
   "properties": {
     "hardness": 2.0,
     "explosion_resistance": 2.0,
@@ -18,22 +18,12 @@
         "top_right"
       ]
     },
-    "facing": {
-      "type": "enum",
-      "values": [
-        "east",
-        "north",
-        "south",
-        "west"
-      ]
-    },
     "open": {
       "type": "boolean"
     }
   },
   "default_state": {
     "corner": "bottom_left",
-    "facing": "north",
     "open": "false"
   },
   "shapes": {
