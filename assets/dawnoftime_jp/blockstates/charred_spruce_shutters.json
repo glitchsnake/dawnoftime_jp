@@ -1,32 +1,32 @@
 {
   "variants": {
-    "facing=south,open=false": {
+    "facing=north,open=false": {
       "model": "dawnoftime_jp:block/japanese/charred_spruce_shutters_closed"
     },
-    "facing=south,open=true": {
-      "model": "dawnoftime_jp:block/japanese/charred_spruce_shutters_open"
-    },
-    "facing=west,open=false": {
-      "model": "dawnoftime_jp:block/japanese/charred_spruce_shutters_closed",
-      "y": 90
-    },
-    "facing=west,open=true": {
-      "model": "dawnoftime_jp:block/japanese/charred_spruce_shutters_open",
-      "y": 90
-    },
-    "facing=north,open=false": {
-      "model": "dawnoftime_jp:block/japanese/charred_spruce_shutters_closed",
-      "y": 180
-    },
     "facing=north,open=true": {
-      "model": "dawnoftime_jp:block/japanese/charred_spruce_shutters_open",
-      "y": 180
+      "model": "dawnoftime_jp:block/japanese/charred_spruce_shutters_open"
     },
     "facing=east,open=false": {
       "model": "dawnoftime_jp:block/japanese/charred_spruce_shutters_closed",
-      "y": 270
+      "y": 90
     },
     "facing=east,open=true": {
+      "model": "dawnoftime_jp:block/japanese/charred_spruce_shutters_open",
+      "y": 90
+    },
+    "facing=south,open=false": {
+      "model": "dawnoftime_jp:block/japanese/charred_spruce_shutters_closed",
+      "y": 180
+    },
+    "facing=south,open=true": {
+      "model": "dawnoftime_jp:block/japanese/charred_spruce_shutters_open",
+      "y": 180
+    },
+    "facing=west,open=false": {
+      "model": "dawnoftime_jp:block/japanese/charred_spruce_shutters_closed",
+      "y": 270
+    },
+    "facing=west,open=true": {
       "model": "dawnoftime_jp:block/japanese/charred_spruce_shutters_open",
       "y": 270
     }

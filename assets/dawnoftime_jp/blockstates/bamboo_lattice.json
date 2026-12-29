@@ -1,17 +1,17 @@
 {
   "variants": {
-    "facing=north": {
+    "facing=south": {
       "model": "dawnoftime_jp:block/general/bamboo_lattice"
     },
-    "facing=east": {
+    "facing=west": {
       "model": "dawnoftime_jp:block/general/bamboo_lattice",
       "y": 90
     },
-    "facing=south": {
+    "facing=north": {
       "model": "dawnoftime_jp:block/general/bamboo_lattice",
       "y": 180
     },
-    "facing=west": {
+    "facing=east": {
       "model": "dawnoftime_jp:block/general/bamboo_lattice",
       "y": 270
     }

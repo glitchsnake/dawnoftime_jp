@@ -1,17 +1,17 @@
 {
   "variants": {
-    "facing=north": {
+    "facing=south": {
       "model": "dawnoftime_jp:block/japanese/japanese_emblem"
     },
-    "facing=east": {
+    "facing=west": {
       "model": "dawnoftime_jp:block/japanese/japanese_emblem",
       "y": 90
     },
-    "facing=south": {
+    "facing=north": {
       "model": "dawnoftime_jp:block/japanese/japanese_emblem",
       "y": 180
     },
-    "facing=west": {
+    "facing=east": {
       "model": "dawnoftime_jp:block/japanese/japanese_emblem",
       "y": 270
     }
