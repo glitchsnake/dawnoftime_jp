@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:spruce_trapdoor",
+  "properties": {
+    "hardness": 3.0,
+    "explosion_resistance": 3.0,
+    "requires_tool": false,
+    "sounds": "minecraft:spruce_planks"
+  },
+  "item": true
+}

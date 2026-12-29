@@ -1,0 +1,52 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Package .hmod
+        id: pkg
+        run: |
+          VERSION="$(python3 -c "import tomllib; print(tomllib.load(open('horizon-mod.toml','rb'))['version'])")"
+          MOD_ID="$(python3 -c "import tomllib; print(tomllib.load(open('horizon-mod.toml','rb'))['id'])")"
+          if [ "${GITHUB_REF_TYPE}" = "tag" ]; then
+            TAG_VERSION="${GITHUB_REF_NAME#v}"
+            if [ "${TAG_VERSION}" != "${VERSION}" ]; then
+              echo "::error::Tag ${GITHUB_REF_NAME} does not match horizon-mod.toml version ${VERSION}"
+              exit 1
+            fi
+          fi
+          OUT="${MOD_ID}-${VERSION}.hmod"
+          # Content .hmod must only contain horizon-mod.toml, assets/, and data/
+          zip -r -X "${OUT}" horizon-mod.toml assets data
+          SHA="$(sha256sum "${OUT}" | awk '{print $1}')"
+          echo "${SHA}  ${OUT}" > "${OUT}.sha256"
+          echo "out=${OUT}" >> "${GITHUB_OUTPUT}"
+          echo "sha=${SHA}" >> "${GITHUB_OUTPUT}"
+          echo "version=${VERSION}" >> "${GITHUB_OUTPUT}"
+          echo "Packaged ${OUT} (SHA256: ${SHA})"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.pkg.outputs.version }}
+          name: v${{ steps.pkg.outputs.version }}
+          body: |
+            Automated release of `${{ steps.pkg.outputs.out }}`.
+
+            **SHA256:** `${{ steps.pkg.outputs.sha }}`
+          files: |
+            ${{ steps.pkg.outputs.out }}
+            ${{ steps.pkg.outputs.out }}.sha256
