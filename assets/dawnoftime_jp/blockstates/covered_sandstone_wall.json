@@ -2,10 +2,10 @@
   "multipart": [
     {
       "when": {
-        "pillar": "low"
+        "up": "true"
       },
       "apply": {
-        "model": "dawnoftime_jp:block/roman/covered_sandstone_wall_post_low"
+        "model": "dawnoftime_jp:block/roman/covered_sandstone_wall_post_tall"
       }
     },
     {
@@ -49,10 +49,10 @@
     },
     {
       "when": {
-        "pillar": "tall"
+        "up": "false"
       },
       "apply": {
-        "model": "dawnoftime_jp:block/roman/covered_sandstone_wall_post_tall"
+        "model": "dawnoftime_jp:block/roman/covered_sandstone_wall_post_low"
       }
     },
     {
