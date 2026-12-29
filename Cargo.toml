@@ -1,0 +1,10 @@
+[package]
+name = "dawnoftime_jp"
+version = "0.3.0"
+edition = "2024"
+license = "MIT"
+description = "Dawn of Time: Japanese Blocks (107 blocks) with smart clicked-face and player-facing placement."
+publish = false
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
