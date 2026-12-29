@@ -7,5 +7,29 @@
     "sounds": "minecraft:spruce_planks",
     "light": 15
   },
-  "item": true
+  "item": true,
+  "shapes": {
+    "default": [
+      [
+        0.125,
+        0.0,
+        0.125,
+        0.875,
+        1.0,
+        0.875
+      ]
+    ]
+  },
+  "collision_shapes": {
+    "default": [
+      [
+        0.125,
+        0.0,
+        0.125,
+        0.875,
+        1.0,
+        0.875
+      ]
+    ]
+  }
 }

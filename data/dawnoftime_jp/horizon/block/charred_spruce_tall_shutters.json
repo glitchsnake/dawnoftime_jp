@@ -34,5 +34,29 @@
     "corner": "bottom_left",
     "facing": "north",
     "open": "false"
+  },
+  "shapes": {
+    "default": [
+      [
+        0.0,
+        0.0,
+        0.875,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "collision_shapes": {
+    "default": [
+      [
+        0.0,
+        0.0,
+        0.875,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ]
   }
 }

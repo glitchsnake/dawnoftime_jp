@@ -6,5 +6,20 @@
     "requires_tool": false,
     "sounds": "minecraft:iron_block"
   },
-  "item": true
+  "item": true,
+  "shapes": {
+    "default": [
+      [
+        0.3594,
+        0.0,
+        0.1944,
+        0.6406,
+        0.3125,
+        0.6875
+      ]
+    ]
+  },
+  "collision_shapes": {
+    "default": []
+  }
 }

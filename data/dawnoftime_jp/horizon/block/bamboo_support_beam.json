@@ -32,5 +32,29 @@
     "axis": "x",
     "pillar_connection": "10_pixels",
     "subaxis": "false"
+  },
+  "shapes": {
+    "default": [
+      [
+        0.0,
+        0.75,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "collision_shapes": {
+    "default": [
+      [
+        0.0,
+        0.75,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ]
   }
 }

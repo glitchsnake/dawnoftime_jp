@@ -20,5 +20,20 @@
   },
   "default_state": {
     "facing": "north"
+  },
+  "shapes": {
+    "default": [
+      [
+        0.0625,
+        0.0,
+        0.3625,
+        0.7188,
+        1.0,
+        0.625
+      ]
+    ]
+  },
+  "collision_shapes": {
+    "default": []
   }
 }
