@@ -1,11 +1,15 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    "minecraft:stone_bricks",
-    "minecraft:stick"
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WT",
+    "TW"
   ],
+  "key": {
+    "W": "minecraft:white_terracotta",
+    "T": "minecraft:gray_terracotta"
+  },
   "result": {
     "id": "dawnoftime_jp:mosaic_floor",
-    "count": 2
+    "count": 4
   }
 }

@@ -1,10 +1,12 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "MMM"
+    "MMM",
+    " H "
   ],
   "key": {
-    "M": "minecraft:spruce_planks"
+    "M": "minecraft:acacia_planks",
+    "H": "minecraft:honeycomb"
   },
   "result": {
     "id": "dawnoftime_jp:waxed_acacia_slab",

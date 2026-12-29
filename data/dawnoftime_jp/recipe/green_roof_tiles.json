@@ -1,11 +1,15 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    "minecraft:stone_bricks",
-    "minecraft:stick"
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    "TTT"
   ],
+  "key": {
+    "G": "minecraft:green_dye",
+    "T": "minecraft:terracotta"
+  },
   "result": {
     "id": "dawnoftime_jp:green_roof_tiles",
-    "count": 2
+    "count": 6
   }
 }

@@ -1,10 +1,10 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "MM"
+    "M M"
   ],
   "key": {
-    "M": "minecraft:spruce_planks"
+    "M": "minecraft:oak_planks"
   },
   "result": {
     "id": "dawnoftime_jp:oak_planks_plate",

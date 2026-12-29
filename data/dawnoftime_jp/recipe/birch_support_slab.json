@@ -1,13 +1,14 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "MMM"
+    "SMS"
   ],
   "key": {
-    "M": "minecraft:spruce_planks"
+    "M": "minecraft:birch_planks",
+    "S": "minecraft:stick"
   },
   "result": {
     "id": "dawnoftime_jp:birch_support_slab",
-    "count": 6
+    "count": 4
   }
 }

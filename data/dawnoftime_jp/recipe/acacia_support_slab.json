@@ -1,13 +1,14 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "MMM"
+    "SMS"
   ],
   "key": {
-    "M": "minecraft:spruce_planks"
+    "M": "minecraft:acacia_planks",
+    "S": "minecraft:stick"
   },
   "result": {
     "id": "dawnoftime_jp:acacia_support_slab",
-    "count": 6
+    "count": 4
   }
 }

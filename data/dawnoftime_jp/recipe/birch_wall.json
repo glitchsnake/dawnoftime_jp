@@ -1,15 +1,14 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "IiI",
-    "IiI"
+    "MMM",
+    "MMM"
   ],
   "key": {
-    "i": "minecraft:birch_log",
-    "I": "minecraft:birch_planks"
+    "M": "minecraft:birch_planks"
   },
   "result": {
-    "count": 9,
-    "id": "dawnoftime_jp:birch_wall"
+    "id": "dawnoftime_jp:birch_wall",
+    "count": 6
   }
 }

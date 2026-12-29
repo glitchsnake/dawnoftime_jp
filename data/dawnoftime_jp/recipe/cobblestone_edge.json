@@ -5,7 +5,7 @@
     "MM"
   ],
   "key": {
-    "M": "minecraft:stone_bricks"
+    "M": "minecraft:cobblestone"
   },
   "result": {
     "id": "dawnoftime_jp:cobblestone_edge",

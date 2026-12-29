@@ -1,11 +1,16 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    "minecraft:bamboo_planks",
-    "minecraft:stick"
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MSM",
+    " S ",
+    "MSM"
   ],
+  "key": {
+    "M": "minecraft:bamboo_planks",
+    "S": "minecraft:stick"
+  },
   "result": {
     "id": "dawnoftime_jp:bamboo_pergola",
-    "count": 2
+    "count": 4
   }
 }

@@ -1,11 +1,15 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    "minecraft:spruce_planks",
-    "minecraft:stick"
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SM",
+    " M"
   ],
+  "key": {
+    "M": "minecraft:mangrove_planks",
+    "S": "minecraft:stick"
+  },
   "result": {
     "id": "dawnoftime_jp:mangrove_support_beam",
-    "count": 2
+    "count": 4
   }
 }
