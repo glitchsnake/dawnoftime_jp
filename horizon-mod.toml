@@ -1,6 +1,6 @@
 id = "dawnoftime_jp"
 name = "Dawn of Time (Complete Horizon Port)"
-version = "0.4.6"
+version = "0.4.7"
 description = "Complete Horizon port of ALL 638 Dawn of Time 1.11.0 blocks (Japanese, Roman, Medieval, German, Persian, Pre-Columbian, Egyptian, General) with smart placement (0 mixins, MIT)."
 authors = ["Poulpinou", "TheGoldenWorld", "glitchsnake (Horizon port)"]
 license = "MIT"
@@ -11,7 +11,7 @@ capabilities = ["registries"]
 
 [native]
 game = "26.4.1"
-horizon = "0ee5716f88bfaa425dfff7755b64244b5e99f17d"
+horizon = "fbf1ec3bd1fa6b7749fb4e9c66f58f94a2e6c5b6"
 mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 [ported_from]
