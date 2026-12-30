@@ -1,6 +1,6 @@
 [package]
 name = "dawnoftime_jp"
-version = "0.4.5"
+version = "0.4.6"
 edition = "2024"
 license = "MIT"
 description = "Dawn of Time: Japanese Blocks (107 blocks) with smart clicked-face and player-facing placement."
