@@ -1,73 +1,79 @@
 {
-  "format_version": "1.9.0",
-  "credit": "Made with Blockbench",
   "ambientocclusion": false,
   "textures": {
-    "1": "dawnoftime_jp:block/spruce_paper_door_rack",
     "particle": "dawnoftime_jp:block/spruce_paper_door_lower",
-    "texture": "dawnoftime_jp:block/spruce_paper_door_lower"
+    "texture": "dawnoftime_jp:block/spruce_paper_door_lower",
+    "side": "dawnoftime_jp:block/spruce_paper_door_lower"
   },
   "elements": [
     {
       "from": [
         0,
         0,
-        6.99
+        0
       ],
       "to": [
+        3,
         16,
-        16,
-        9.01
+        16
       ],
       "faces": {
-        "north": {
+        "west": {
           "uv": [
             16,
             0,
             0,
             16
           ],
-          "texture": "#texture"
+          "texture": "#texture",
+          "cullface": "west"
         },
         "east": {
           "uv": [
             0,
             0,
-            2,
-            16
-          ],
-          "texture": "#1",
-          "cullface": "west"
-        },
-        "south": {
-          "uv": [
-            0,
-            0,
             16,
             16
           ],
           "texture": "#texture"
         },
-        "west": {
+        "north": {
           "uv": [
-            2,
             0,
             0,
+            3,
             16
           ],
-          "texture": "#1",
-          "cullface": "west"
+          "texture": "#side",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            3,
+            16
+          ],
+          "texture": "#side",
+          "cullface": "south"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            3,
+            16
+          ],
+          "texture": "#side"
         },
         "down": {
           "uv": [
             0,
             0,
-            2,
+            3,
             16
           ],
-          "rotation": 90,
-          "texture": "#1",
-          "cullface": "west"
+          "texture": "#side"
         }
       }
     }

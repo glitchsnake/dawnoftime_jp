@@ -11,7 +11,16 @@
           "name": "dawnoftime_jp:red_painted_windowed_door"
         }
       ],
-      "rolls": 1
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "dawnoftime_jp:red_painted_windowed_door",
+          "properties": {
+            "half": "lower"
+          }
+        }
+      ]
     }
   ],
   "random_sequence": "dawnoftime_jp:blocks/red_painted_windowed_door"

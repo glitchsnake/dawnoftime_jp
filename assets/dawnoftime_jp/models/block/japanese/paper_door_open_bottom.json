@@ -1,68 +1,78 @@
 {
-  "credit": "Made with Blockbench",
   "ambientocclusion": false,
   "textures": {
-    "side": "dawnoftime_jp:block/paper_wall",
     "particle": "dawnoftime_jp:block/paper_door_lower",
-    "texture": "dawnoftime_jp:block/paper_door_lower"
+    "texture": "dawnoftime_jp:block/paper_door_lower",
+    "side": "dawnoftime_jp:block/paper_wall"
   },
   "elements": [
     {
       "from": [
-        -12,
         0,
-        6.99
+        0,
+        0
       ],
       "to": [
-        4,
+        3,
         16,
-        9.01
+        16
       ],
       "faces": {
+        "west": {
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ],
+          "texture": "#texture",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#texture"
+        },
         "north": {
           "uv": [
             0,
             0,
-            16,
+            3,
             16
           ],
-          "texture": "#texture"
-        },
-        "east": {
-          "uv": [
-            7,
-            0,
-            9,
-            16
-          ],
-          "texture": "#side"
+          "texture": "#side",
+          "cullface": "north"
         },
         "south": {
           "uv": [
-            16,
             0,
             0,
+            3,
             16
           ],
-          "texture": "#texture"
+          "texture": "#side",
+          "cullface": "south"
         },
-        "west": {
+        "up": {
           "uv": [
-            7,
             0,
-            9,
+            0,
+            3,
             16
           ],
           "texture": "#side"
         },
         "down": {
           "uv": [
-            7,
             0,
-            9,
+            0,
+            3,
             16
           ],
-          "rotation": 90,
           "texture": "#side"
         }
       }
